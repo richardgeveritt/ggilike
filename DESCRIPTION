@@ -1,0 +1,22 @@
+Package: ggilike
+Type: Package
+Title: Plotting and Summarising Output from the ilike Package
+Version: 0.1.0
+Authors@R: 
+    person(given = c("Richard","G"),
+           family = "Everitt",
+           role = c("aut", "cre"),
+           email = "richard.g.everitt@gmail.com",
+           comment = c(ORCID = "0000-0002-0822-5648"))
+Maintainer: Richard G Everitt <richard.g.everitt@gmail.com>
+Description: Functions for summarising and plotting the output of the algorithms in the ilike package that the ggsmc package does not cover, starting with the output of Markov chain Monte Carlo (MCMC). Output of importance sampling, sequential Monte Carlo and ensemble-based methods is summarised and plotted by ggsmc, on which this package builds.
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports: ggsmc (>= 0.3.0)
+Remotes: richardgeveritt/ggsmc
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Depends: 
+    R (>= 3.5.0)
+License: MIT + file LICENSE
+Config/roxygen2/version: 8.1.0
